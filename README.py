@@ -1,4 +1,5 @@
 import random
+import keyboard
 import time
 Stock_market={
     "NVDA" : 215.75,
@@ -14,7 +15,12 @@ Stock_market={
     "PLTR" : 50.00,
     "DELL" : 145.25,
     "CRWD" : 895.50}
+print("press q to exit")
 while True:
+    if keyboard.is_pressed("q"):
+        print ("goodbye")
+        break
+    
     print("=== 📈 dynamic stock stimulation 📈 ===")
     for ticker, price in Stock_market.items():
 
