@@ -21,7 +21,7 @@ while True:
         print ("goodbye")
         break
     
-    print("=== 📈 dynamic stock stimulation 📈 ===")
+    print("=== 📈 dynamic stock simulation 📈 ===")
     for ticker, price in Stock_market.items():
 
         change = random.uniform(-0.05, 0.05)
